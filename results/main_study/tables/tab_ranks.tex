@@ -1,0 +1,30 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Mean ranks of the methods that evaluate feasible points only (1 is best). Synthetic: $N=24$, $\chi^2=177.81$, CD$=5.04$. Beamforming: $N=9$, $\chi^2=122.64$, CD$=8.23$. Critical differences follow the Nemenyi approximation at $\alpha=0.05$.}
+  \label{tab:ranks}
+  \begin{tabular}{lcccc}
+    \toprule
+    Method & Synthetic & vs. best & Beamforming & vs. best \\
+    \midrule
+    \textsc{AHR-BB} & 2.96 & best & 3.06 & best \\
+    \textsc{Riem-BB} & 3.94 & within CD & 5.50 & within CD \\
+    \textsc{Proj-BB} & 4.10 & within CD & 5.83 & within CD \\
+    \textsc{Chord-BB} & 6.92 & within CD & 9.89 & within CD \\
+    \textsc{Chord-Adam} & 6.96 & within CD & 16.44 & $>$CD \\
+    \textsc{AHR-Adam} & 7.54 & within CD & 14.22 & $>$CD \\
+    \textsc{Riem-Adam} & 8.33 & $>$CD & 14.89 & $>$CD \\
+    \textsc{Proj-Adam} & 8.67 & $>$CD & 15.89 & $>$CD \\
+    \textsc{AHR-Mom} & 8.79 & $>$CD & 3.33 & within CD \\
+    \textsc{AHR-GD} & 9.42 & $>$CD & 6.44 & within CD \\
+    \textsc{Chord-Mom} & 9.54 & $>$CD & 6.50 & within CD \\
+    \textsc{Riem-Mom} & 11.17 & $>$CD & 3.72 & within CD \\
+    \textsc{Proj-Mom} & 11.46 & $>$CD & 4.39 & within CD \\
+    \textsc{Riem-GD} & 12.56 & $>$CD & 10.83 & within CD \\
+    \textsc{Proj-GD} & 12.75 & $>$CD & 11.06 & within CD \\
+    \textsc{RCG+Esc} & 13.19 & $>$CD & 10.61 & within CD \\
+    \textsc{Chord-GD} & 14.71 & $>$CD & 10.39 & within CD \\
+    \bottomrule
+  \end{tabular}
+\end{table}

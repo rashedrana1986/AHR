@@ -1,0 +1,35 @@
+\begin{sidewaystable}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Simulated beamforming in dB (medians). Columns 1--6: worst-user SNR, higher is better. Columns 7--12: mean leakage SNR, lower is better. Bold marks the best values among the methods that evaluate feasible points only.}
+  \label{tab:beam_db}
+  \begin{tabular}{lcccccccccccc}
+    \toprule
+    Method & \texttt{B20P} & \texttt{B40P} & \texttt{B64P} & \texttt{B20S} & \texttt{B40S} & \texttt{B64S} & \texttt{B20S} & \texttt{B40S} & \texttt{B64S} & \texttt{B20L} & \texttt{B40L} & \texttt{B64L} \\
+    \midrule
+    \textsc{Proj-GD} & 13.29 & 15.94 & 17.72 & 13.70 & 16.18 & 17.98 & 9.29 & 8.90 & 8.82 & \textbf{1.66} & 0.48 & 0.01 \\
+    \textsc{Riem-GD} & 13.39 & 15.86 & 17.63 & 13.65 & 16.22 & 17.87 & 9.47 & 9.04 & 8.32 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{Chord-GD} & 13.37 & 15.94 & 17.59 & 13.71 & 16.16 & 17.96 & 9.19 & 9.01 & 8.87 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{AHR-GD} & 13.49 & 15.95 & 17.71 & 13.73 & 16.29 & \textbf{18.04} & 9.04 & \textbf{8.75} & 8.50 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \midrule
+    \textsc{Proj-Mom} & 13.50 & 16.02 & 17.85 & 13.73 & \textbf{16.35} & \textbf{18.04} & 9.10 & 8.87 & 8.48 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{Riem-Mom} & 13.50 & 16.02 & 17.92 & 13.73 & \textbf{16.35} & \textbf{18.04} & 9.10 & 9.10 & 8.68 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{Chord-Mom} & 13.49 & 16.12 & 17.92 & 13.73 & \textbf{16.35} & 18.02 & 9.05 & 9.12 & 8.53 & 1.67 & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{AHR-Mom} & 13.49 & 16.14 & \textbf{17.94} & 13.74 & \textbf{16.35} & \textbf{18.04} & 9.11 & 9.11 & 8.53 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \midrule
+    \textsc{Proj-Adam} & 13.04 & 15.81 & 17.62 & 13.50 & 16.07 & 17.78 & 9.59 & 9.31 & 9.15 & 1.97 & 0.89 & 0.93 \\
+    \textsc{Riem-Adam} & 13.07 & 15.82 & 17.63 & 13.52 & 16.09 & 17.77 & 9.10 & 9.39 & 9.00 & 1.96 & 0.80 & 0.57 \\
+    \textsc{Chord-Adam} & 13.27 & 15.75 & 17.55 & 13.49 & 15.95 & 17.68 & 9.62 & 9.24 & 8.93 & 1.99 & 0.89 & 0.84 \\
+    \textsc{AHR-Adam} & 13.21 & 15.90 & 17.65 & 13.52 & 16.06 & 17.79 & 9.24 & 9.01 & 8.44 & 1.97 & 0.82 & 0.44 \\
+    \midrule
+    \textsc{Proj-BB} & 13.49 & 15.96 & 17.77 & 13.73 & \textbf{16.35} & \textbf{18.04} & 9.10 & 8.77 & 8.58 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{Riem-BB} & 13.49 & 15.96 & 17.77 & 13.73 & \textbf{16.35} & \textbf{18.04} & 9.10 & 8.81 & 8.57 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{Chord-BB} & 13.46 & 15.95 & 17.71 & 13.71 & 16.30 & 18.02 & \textbf{8.96} & 8.95 & 8.81 & 1.67 & \textbf{0.47} & \textbf{$-$0.01} \\
+    \textsc{AHR-BB} & \textbf{13.51} & \textbf{16.15} & 17.85 & \textbf{13.75} & \textbf{16.35} & \textbf{18.04} & 9.11 & 9.23 & 8.73 & \textbf{1.66} & \textbf{0.47} & \textbf{$-$0.01} \\
+    \midrule
+    \textsc{RCG+Esc} & 13.45 & 16.01 & 17.70 & 13.70 & 16.23 & 17.84 & 9.56 & 9.16 & \textbf{8.23} & \textbf{1.66} & 0.48 & 0.01 \\
+    \textsc{SLSQP} & 13.53 & 16.26 & 18.02 & 13.75 & 16.51 & 18.11 & 9.67 & 9.23 & 9.03 & 1.66 & 0.47 & $-$0.01 \\
+    \bottomrule
+  \end{tabular}
+\end{sidewaystable}

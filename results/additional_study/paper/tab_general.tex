@@ -1,0 +1,41 @@
+\begin{table}[p]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{5pt}
+  \caption{Additional experiments: significant wins / not significant / significant losses of \textsc{AHR} over all four base optimizers, after Holm correction inside each line ($m$ tests). Selected: multipliers chosen on separate instances of the same experiment; main: multipliers of Table~\ref{tab:steps}. Some functions occur in several lines, so the counts of different lines must not be added.}
+  \label{tab:general}
+  \begin{tabular}{@{}llccccc@{}}
+    \toprule
+    Experiment & Multiplier & $m$ & \textsc{Proj} & \textsc{Riem} & \textsc{Chord} & \textsc{RCG+Esc} \\
+    \midrule
+    New functions, $D\in\{20,100,200\}$ & selected & 384 & 43/50/3 & 50/46/0 & 39/50/7 & 63/23/10 \\
+     & main & 384 & 44/51/1 & 46/47/3 & 35/58/3 & 55/28/13 \\
+    Main functions, $D\in\{100,200\}$ & selected & 256 & 34/25/5 & 27/36/1 & 27/32/5 & 51/8/5 \\
+     & main & 256 & 32/22/10 & 28/27/9 & 25/35/4 & 44/12/8 \\
+    \midrule
+    No gradient noise & selected & 256 & 25/38/1 & 28/32/4 & 27/34/3 & 39/21/4 \\
+     & main & 256 & 24/40/0 & 22/42/0 & 24/39/1 & 39/20/5 \\
+    Gradient noise 1\% & selected & 256 & 28/35/1 & 20/40/4 & 22/36/6 & 42/15/7 \\
+     & main & 256 & 24/40/0 & 23/41/0 & 22/39/3 & 40/18/6 \\
+    Gradient noise 10\% & selected & 256 & 26/37/1 & 24/38/2 & 19/38/7 & 39/21/4 \\
+     & main & 256 & 28/35/1 & 25/39/0 & 20/38/6 & 41/15/8 \\
+    Gradient noise 50\% & selected & 256 & 18/42/4 & 17/41/6 & 16/41/7 & 17/27/20 \\
+     & main & 256 & 19/43/2 & 19/43/2 & 15/36/13 & 37/16/11 \\
+    \midrule
+    Shell $[3.8, 4.0]$ & main & 128 & 13/19/0 & 13/19/0 & 13/19/0 & 18/11/3 \\
+    Shell $[2.0, 4.0]$ & main & 128 & 14/18/0 & 13/19/0 & 11/19/2 & 21/8/3 \\
+    Shell $[0.8, 1.0]$ & main & 128 & 11/18/3 & 12/19/1 & 13/17/2 & 17/10/5 \\
+    Shell $[0.4, 0.6]$ & main & 128 & 7/22/3 & 12/20/0 & 10/18/4 & 19/9/4 \\
+    \midrule
+    100 evaluations & main & 256 & 23/29/12 & 21/31/12 & 21/29/14 & 25/24/15 \\
+    200 evaluations & main & 256 & 19/37/8 & 19/37/8 & 19/37/8 & 31/25/8 \\
+    500 evaluations & main & 256 & 25/36/3 & 22/38/4 & 21/40/3 & 36/22/6 \\
+    1000 evaluations & main & 256 & 25/38/1 & 25/38/1 & 24/38/2 & 39/19/6 \\
+    2000 evaluations & main & 256 & 26/36/2 & 25/38/1 & 24/38/2 & 37/18/9 \\
+    5000 evaluations & main & 256 & 23/38/3 & 20/41/3 & 19/42/3 & 31/22/11 \\
+    \midrule
+    Real data, full gradient & main & 48 & 5/7/0 & 6/6/0 & 6/5/1 & 3/6/3 \\
+    Real data, batches of 32 & main & 48 & 2/7/3 & 1/8/3 & 5/6/1 & 5/2/5 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

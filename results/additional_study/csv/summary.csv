@@ -1,0 +1,99 @@
+experiment,title,method,opponent,win,ns,loss
+new_tuned,"new families, tuned",AHR,Proj,43,50,3
+new_tuned,"new families, tuned",AHR,Riem,50,46,0
+new_tuned,"new families, tuned",AHR,Chord,39,50,7
+new_frozen,"new families, frozen",AHR,Proj,44,51,1
+new_frozen,"new families, frozen",AHR,Riem,46,47,3
+new_frozen,"new families, frozen",AHR,Chord,35,58,3
+old_tuned,"main functions, high dimension, tuned",AHR,Proj,34,25,5
+old_tuned,"main functions, high dimension, tuned",AHR,Riem,27,36,1
+old_tuned,"main functions, high dimension, tuned",AHR,Chord,27,32,5
+old_frozen,"main functions, high dimension, frozen",AHR,Proj,32,22,10
+old_frozen,"main functions, high dimension, frozen",AHR,Riem,28,27,9
+old_frozen,"main functions, high dimension, frozen",AHR,Chord,25,35,4
+spg_new,"SPG, new families",AHR-BB,SPG,7,17,0
+spg_old,"SPG, main functions, high dimension",AHR-BB,SPG,9,6,1
+noise_tuned_0,"noise 0, tuned",AHR,Proj,25,38,1
+noise_tuned_0,"noise 0, tuned",AHR,Riem,28,32,4
+noise_tuned_0,"noise 0, tuned",AHR,Chord,27,34,3
+noise_tuned_0_smooth,"noise 0, tuned, AHRs",AHRs,Proj,24,36,4
+noise_tuned_0_smooth,"noise 0, tuned, AHRs",AHRs,Riem,25,33,6
+noise_tuned_0_smooth,"noise 0, tuned, AHRs",AHRs,Chord,28,33,3
+noise_tuned_0.01,"noise 0.01, tuned",AHR,Proj,28,35,1
+noise_tuned_0.01,"noise 0.01, tuned",AHR,Riem,20,40,4
+noise_tuned_0.01,"noise 0.01, tuned",AHR,Chord,22,36,6
+noise_tuned_0.01_smooth,"noise 0.01, tuned, AHRs",AHRs,Proj,28,32,4
+noise_tuned_0.01_smooth,"noise 0.01, tuned, AHRs",AHRs,Riem,21,39,4
+noise_tuned_0.01_smooth,"noise 0.01, tuned, AHRs",AHRs,Chord,23,35,6
+noise_tuned_0.1,"noise 0.1, tuned",AHR,Proj,26,37,1
+noise_tuned_0.1,"noise 0.1, tuned",AHR,Riem,24,38,2
+noise_tuned_0.1,"noise 0.1, tuned",AHR,Chord,19,38,7
+noise_tuned_0.1_smooth,"noise 0.1, tuned, AHRs",AHRs,Proj,24,30,10
+noise_tuned_0.1_smooth,"noise 0.1, tuned, AHRs",AHRs,Riem,22,31,11
+noise_tuned_0.1_smooth,"noise 0.1, tuned, AHRs",AHRs,Chord,19,32,13
+noise_tuned_0.5,"noise 0.5, tuned",AHR,Proj,18,42,4
+noise_tuned_0.5,"noise 0.5, tuned",AHR,Riem,17,41,6
+noise_tuned_0.5,"noise 0.5, tuned",AHR,Chord,16,41,7
+noise_tuned_0.5_smooth,"noise 0.5, tuned, AHRs",AHRs,Proj,20,39,5
+noise_tuned_0.5_smooth,"noise 0.5, tuned, AHRs",AHRs,Riem,18,40,6
+noise_tuned_0.5_smooth,"noise 0.5, tuned, AHRs",AHRs,Chord,18,34,12
+noise_frozen_0,"noise 0, frozen",AHR,Proj,24,40,0
+noise_frozen_0,"noise 0, frozen",AHR,Riem,22,42,0
+noise_frozen_0,"noise 0, frozen",AHR,Chord,24,39,1
+noise_frozen_0_smooth,"noise 0, frozen, AHRs",AHRs,Proj,22,38,4
+noise_frozen_0_smooth,"noise 0, frozen, AHRs",AHRs,Riem,20,41,3
+noise_frozen_0_smooth,"noise 0, frozen, AHRs",AHRs,Chord,26,35,3
+noise_frozen_0.01,"noise 0.01, frozen",AHR,Proj,24,40,0
+noise_frozen_0.01,"noise 0.01, frozen",AHR,Riem,23,41,0
+noise_frozen_0.01,"noise 0.01, frozen",AHR,Chord,22,39,3
+noise_frozen_0.01_smooth,"noise 0.01, frozen, AHRs",AHRs,Proj,23,37,4
+noise_frozen_0.01_smooth,"noise 0.01, frozen, AHRs",AHRs,Riem,22,38,4
+noise_frozen_0.01_smooth,"noise 0.01, frozen, AHRs",AHRs,Chord,21,37,6
+noise_frozen_0.1,"noise 0.1, frozen",AHR,Proj,28,35,1
+noise_frozen_0.1,"noise 0.1, frozen",AHR,Riem,25,39,0
+noise_frozen_0.1,"noise 0.1, frozen",AHR,Chord,20,38,6
+noise_frozen_0.1_smooth,"noise 0.1, frozen, AHRs",AHRs,Proj,24,39,1
+noise_frozen_0.1_smooth,"noise 0.1, frozen, AHRs",AHRs,Riem,20,43,1
+noise_frozen_0.1_smooth,"noise 0.1, frozen, AHRs",AHRs,Chord,20,37,7
+noise_frozen_0.5,"noise 0.5, frozen",AHR,Proj,19,43,2
+noise_frozen_0.5,"noise 0.5, frozen",AHR,Riem,19,43,2
+noise_frozen_0.5,"noise 0.5, frozen",AHR,Chord,15,36,13
+noise_frozen_0.5_smooth,"noise 0.5, frozen, AHRs",AHRs,Proj,23,39,2
+noise_frozen_0.5_smooth,"noise 0.5, frozen, AHRs",AHRs,Riem,23,38,3
+noise_frozen_0.5_smooth,"noise 0.5, frozen, AHRs",AHRs,Chord,15,33,16
+shell_3.8_4.0,"shell [3.8,4.0]",AHR,Proj,13,19,0
+shell_3.8_4.0,"shell [3.8,4.0]",AHR,Riem,13,19,0
+shell_3.8_4.0,"shell [3.8,4.0]",AHR,Chord,13,19,0
+shell_2.0_4.0,"shell [2.0,4.0]",AHR,Proj,14,18,0
+shell_2.0_4.0,"shell [2.0,4.0]",AHR,Riem,13,19,0
+shell_2.0_4.0,"shell [2.0,4.0]",AHR,Chord,11,19,2
+shell_0.8_1.0,"shell [0.8,1.0]",AHR,Proj,11,18,3
+shell_0.8_1.0,"shell [0.8,1.0]",AHR,Riem,12,19,1
+shell_0.8_1.0,"shell [0.8,1.0]",AHR,Chord,13,17,2
+shell_0.4_0.6,"shell [0.4,0.6]",AHR,Proj,7,22,3
+shell_0.4_0.6,"shell [0.4,0.6]",AHR,Riem,12,20,0
+shell_0.4_0.6,"shell [0.4,0.6]",AHR,Chord,10,18,4
+budget_100,100 evaluations,AHR,Proj,23,29,12
+budget_100,100 evaluations,AHR,Riem,21,31,12
+budget_100,100 evaluations,AHR,Chord,21,29,14
+budget_200,200 evaluations,AHR,Proj,19,37,8
+budget_200,200 evaluations,AHR,Riem,19,37,8
+budget_200,200 evaluations,AHR,Chord,19,37,8
+budget_500,500 evaluations,AHR,Proj,25,36,3
+budget_500,500 evaluations,AHR,Riem,22,38,4
+budget_500,500 evaluations,AHR,Chord,21,40,3
+budget_1000,1000 evaluations,AHR,Proj,25,38,1
+budget_1000,1000 evaluations,AHR,Riem,25,38,1
+budget_1000,1000 evaluations,AHR,Chord,24,38,2
+budget_2000,2000 evaluations,AHR,Proj,26,36,2
+budget_2000,2000 evaluations,AHR,Riem,25,38,1
+budget_2000,2000 evaluations,AHR,Chord,24,38,2
+budget_5000,5000 evaluations,AHR,Proj,23,38,3
+budget_5000,5000 evaluations,AHR,Riem,20,41,3
+budget_5000,5000 evaluations,AHR,Chord,19,42,3
+real_batch_all,"real data, batch=all",AHR,Proj,5,7,0
+real_batch_all,"real data, batch=all",AHR,Riem,6,6,0
+real_batch_all,"real data, batch=all",AHR,Chord,6,5,1
+real_batch_32,"real data, batch=32",AHR,Proj,2,7,3
+real_batch_32,"real data, batch=32",AHR,Riem,1,8,3
+real_batch_32,"real data, batch=32",AHR,Chord,5,6,1

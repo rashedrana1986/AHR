@@ -8,6 +8,8 @@ The study compares boundary operators for first-order optimization on the shell
 `{ x : R_in <= ||x|| <= R_out }` when every evaluated point must be feasible, every step has a length limit, and no
 line search is allowed.
 
+An archived copy of the code and the results is stored in Mendeley Data: https://doi.org/10.17632/98xw8j4yyn.1
+
 ## Contents
 
 | Path | Content |

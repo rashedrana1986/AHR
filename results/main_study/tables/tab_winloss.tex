@@ -1,0 +1,37 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Paired Wilcoxon signed-rank tests of \textsc{AHR}: significant wins / not significant / significant losses after Holm correction inside each column ($m=384$ for the synthetic suite, Syn.; $m=144$ for beamforming, BF). With $\nu=1$ all operators share one step setting. In the tuned columns every method uses its own multiplier (Table~\ref{tab:steps}); transferred means the multipliers of the synthetic suite.}
+  \label{tab:winloss}
+  \begin{tabular}{llccccc}
+    \toprule
+    Method & Opponent & Syn., $\nu=1$ & Syn., tuned & BF, $\nu=1$ & BF, transferred & BF, tuned \\
+    \midrule
+    \textsc{AHR-GD} & \textsc{Proj-GD} & 18/6/0 & 16/8/0 & 9/0/0 & 8/1/0 & 8/1/0 \\
+     & \textsc{Riem-GD} & 18/6/0 & 12/12/0 & 9/0/0 & 8/1/0 & 4/5/0 \\
+     & \textsc{Chord-GD} & 23/1/0 & 17/7/0 & 8/1/0 & 8/1/0 & 7/2/0 \\
+     & \textsc{RCG+Esc} & 16/8/0 & 9/15/0 & 9/0/0 & 5/4/0 & 5/4/0 \\
+    \midrule
+    \textsc{AHR-Mom} & \textsc{Proj-Mom} & 4/20/0 & 7/17/0 & 9/0/0 & 9/0/0 & 1/8/0 \\
+     & \textsc{Riem-Mom} & 1/23/0 & 9/15/0 & 9/0/0 & 9/0/0 & 1/8/0 \\
+     & \textsc{Chord-Mom} & 3/19/2 & 3/19/2 & 3/6/0 & 3/6/0 & 4/5/0 \\
+     & \textsc{RCG+Esc} & 18/4/2 & 14/8/2 & 9/0/0 & 7/2/0 & 9/0/0 \\
+    \midrule
+    \textsc{AHR-Adam} & \textsc{Proj-Adam} & 9/15/0 & 2/22/0 & 1/8/0 & 2/7/0 & 2/7/0 \\
+     & \textsc{Riem-Adam} & 10/14/0 & 4/20/0 & 0/9/0 & 0/9/0 & 0/9/0 \\
+     & \textsc{Chord-Adam} & 0/21/3 & 1/23/0 & 7/2/0 & 6/3/0 & 3/6/0 \\
+     & \textsc{RCG+Esc} & 8/16/0 & 14/10/0 & 2/7/0 & 0/2/7 & 0/2/7 \\
+    \midrule
+    \textsc{AHR-BB} & \textsc{Proj-BB} & 6/18/0 & 6/18/0 & 7/2/0 & 7/2/0 & 7/2/0 \\
+     & \textsc{Riem-BB} & 8/16/0 & 7/17/0 & 7/2/0 & 7/2/0 & 7/2/0 \\
+     & \textsc{Chord-BB} & 9/15/0 & 9/15/0 & 9/0/0 & 9/0/0 & 9/0/0 \\
+     & \textsc{RCG+Esc} & 24/0/0 & 19/5/0 & 9/0/0 & 9/0/0 & 9/0/0 \\
+    \midrule
+    All bases & \textsc{Proj} & 37/59/0 & 31/65/0 & 26/10/0 & 26/10/0 & 18/18/0 \\
+     & \textsc{Riem} & 37/59/0 & 32/64/0 & 25/11/0 & 24/12/0 & 12/24/0 \\
+     & \textsc{Chord} & 35/56/5 & 30/64/2 & 27/9/0 & 26/10/0 & 23/13/0 \\
+     & \textsc{RCG+Esc} & 66/28/2 & 56/38/2 & 29/7/0 & 21/8/7 & 23/6/7 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

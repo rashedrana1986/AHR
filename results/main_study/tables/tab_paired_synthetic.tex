@@ -1,0 +1,38 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Synthetic suite: paired Wilcoxon signed-rank tests at the tuned step sizes, Holm correction within each family (top: $m=384$; bottom: \textsc{Chord} follow-up, $m=192$). The last column counts wins whose medians differ by at least 1\%.}
+  \label{tab:paired_synthetic}
+  \begin{tabular}{lccccc}
+    \toprule
+    Comparison & Win & NS & Loss & mean $r_{\mathrm{rb}}$ & Wins $\ge1\%$ \\
+    \midrule
+    \textsc{AHR-GD} vs \textsc{Proj-GD} & 16 & 8 & 0 & $+0.64$ & 16 \\
+    \textsc{AHR-GD} vs \textsc{Riem-GD} & 12 & 12 & 0 & $+0.65$ & 12 \\
+    \textsc{AHR-GD} vs \textsc{Chord-GD} & 17 & 7 & 0 & $+0.80$ & 17 \\
+    \textsc{AHR-GD} vs \textsc{RCG+Esc} & 9 & 15 & 0 & $+0.67$ & 9 \\
+    \textsc{AHR-Mom} vs \textsc{Proj-Mom} & 7 & 17 & 0 & $+0.42$ & 7 \\
+    \textsc{AHR-Mom} vs \textsc{Riem-Mom} & 9 & 15 & 0 & $+0.40$ & 9 \\
+    \textsc{AHR-Mom} vs \textsc{Chord-Mom} & 3 & 19 & 2 & $+0.24$ & 3 \\
+    \textsc{AHR-Mom} vs \textsc{RCG+Esc} & 14 & 8 & 2 & $+0.46$ & 14 \\
+    \textsc{AHR-Adam} vs \textsc{Proj-Adam} & 2 & 22 & 0 & $+0.25$ & 2 \\
+    \textsc{AHR-Adam} vs \textsc{Riem-Adam} & 4 & 20 & 0 & $+0.19$ & 4 \\
+    \textsc{AHR-Adam} vs \textsc{Chord-Adam} & 1 & 23 & 0 & $-0.20$ & 1 \\
+    \textsc{AHR-Adam} vs \textsc{RCG+Esc} & 14 & 10 & 0 & $+0.56$ & 14 \\
+    \textsc{AHR-BB} vs \textsc{Proj-BB} & 6 & 18 & 0 & $+0.47$ & 6 \\
+    \textsc{AHR-BB} vs \textsc{Riem-BB} & 7 & 17 & 0 & $+0.71$ & 7 \\
+    \textsc{AHR-BB} vs \textsc{Chord-BB} & 9 & 15 & 0 & $+0.76$ & 9 \\
+    \textsc{AHR-BB} vs \textsc{RCG+Esc} & 19 & 5 & 0 & $+0.87$ & 19 \\
+    \midrule
+    \textsc{Chord-GD} vs \textsc{Proj-GD} & 3 & 16 & 5 & $-0.34$ & 3 \\
+    \textsc{Chord-GD} vs \textsc{Riem-GD} & 2 & 13 & 9 & $-0.42$ & 2 \\
+    \textsc{Chord-Mom} vs \textsc{Proj-Mom} & 7 & 16 & 1 & $+0.28$ & 7 \\
+    \textsc{Chord-Mom} vs \textsc{Riem-Mom} & 7 & 13 & 4 & $+0.20$ & 7 \\
+    \textsc{Chord-Adam} vs \textsc{Proj-Adam} & 2 & 20 & 2 & $+0.37$ & 2 \\
+    \textsc{Chord-Adam} vs \textsc{Riem-Adam} & 3 & 20 & 1 & $+0.31$ & 3 \\
+    \textsc{Chord-BB} vs \textsc{Proj-BB} & 0 & 16 & 8 & $-0.63$ & 0 \\
+    \textsc{Chord-BB} vs \textsc{Riem-BB} & 0 & 15 & 9 & $-0.74$ & 0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

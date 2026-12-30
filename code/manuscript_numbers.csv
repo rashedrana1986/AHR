@@ -1,0 +1,289 @@
+key,value,meaning
+tuned_at_grid_edge,none,methods whose best multiplier is the smallest or largest grid value
+synthetic_friedman,chi2=177.811; p=2.31e-29; N=24; k=17; CD=5.041,"tuned steps, feasible methods"
+synthetic_friedman_by_function,chi2=65.215; p=6.77e-08; N=8,ranks averaged over D first
+beamforming_friedman,chi2=122.638; p=1.71e-18; N=9; k=17; CD=8.233,steps tuned on beamforming instances
+synthetic_AHR|AHR-GD vs Proj-GD,16W/8NS/0L,Holm family of 384; mean r_rb +0.642
+synthetic_AHR|AHR-GD vs Riem-GD,12W/12NS/0L,Holm family of 384; mean r_rb +0.649
+synthetic_AHR|AHR-GD vs Chord-GD,17W/7NS/0L,Holm family of 384; mean r_rb +0.797
+synthetic_AHR|AHR-GD vs RCG,9W/15NS/0L,Holm family of 384; mean r_rb +0.665
+synthetic_AHR|AHR-Mom vs Proj-Mom,7W/17NS/0L,Holm family of 384; mean r_rb +0.420
+synthetic_AHR|AHR-Mom vs Riem-Mom,9W/15NS/0L,Holm family of 384; mean r_rb +0.398
+synthetic_AHR|AHR-Mom vs Chord-Mom,3W/19NS/2L,Holm family of 384; mean r_rb +0.237
+synthetic_AHR|AHR-Mom vs RCG,14W/8NS/2L,Holm family of 384; mean r_rb +0.458
+synthetic_AHR|AHR-Adam vs Proj-Adam,2W/22NS/0L,Holm family of 384; mean r_rb +0.253
+synthetic_AHR|AHR-Adam vs Riem-Adam,4W/20NS/0L,Holm family of 384; mean r_rb +0.189
+synthetic_AHR|AHR-Adam vs Chord-Adam,1W/23NS/0L,Holm family of 384; mean r_rb -0.195
+synthetic_AHR|AHR-Adam vs RCG,14W/10NS/0L,Holm family of 384; mean r_rb +0.558
+synthetic_AHR|AHR-BB vs Proj-BB,6W/18NS/0L,Holm family of 384; mean r_rb +0.470
+synthetic_AHR|AHR-BB vs Riem-BB,7W/17NS/0L,Holm family of 384; mean r_rb +0.711
+synthetic_AHR|AHR-BB vs Chord-BB,9W/15NS/0L,Holm family of 384; mean r_rb +0.763
+synthetic_AHR|AHR-BB vs RCG,19W/5NS/0L,Holm family of 384; mean r_rb +0.875
+synthetic_AHR|all bases vs Proj,31W/65NS/0L,31 of the wins have a median difference of at least 1%
+synthetic_AHR|all bases vs Riem,32W/64NS/0L,32 of the wins have a median difference of at least 1%
+synthetic_AHR|all bases vs Chord,30W/64NS/2L,30 of the wins have a median difference of at least 1%
+synthetic_AHR|all bases vs RCG,56W/38NS/2L,56 of the wins have a median difference of at least 1%
+synthetic_Chord|Chord-GD vs Proj-GD,3W/16NS/5L,Holm family of 192; mean r_rb -0.341
+synthetic_Chord|Chord-GD vs Riem-GD,2W/13NS/9L,Holm family of 192; mean r_rb -0.424
+synthetic_Chord|Chord-Mom vs Proj-Mom,7W/16NS/1L,Holm family of 192; mean r_rb +0.280
+synthetic_Chord|Chord-Mom vs Riem-Mom,7W/13NS/4L,Holm family of 192; mean r_rb +0.197
+synthetic_Chord|Chord-Adam vs Proj-Adam,2W/20NS/2L,Holm family of 192; mean r_rb +0.370
+synthetic_Chord|Chord-Adam vs Riem-Adam,3W/20NS/1L,Holm family of 192; mean r_rb +0.305
+synthetic_Chord|Chord-BB vs Proj-BB,0W/16NS/8L,Holm family of 192; mean r_rb -0.629
+synthetic_Chord|Chord-BB vs Riem-BB,0W/15NS/9L,Holm family of 192; mean r_rb -0.740
+synthetic_Chord|all bases vs Proj,12W/68NS/16L,12 of the wins have a median difference of at least 1%
+synthetic_Chord|all bases vs Riem,12W/61NS/23L,12 of the wins have a median difference of at least 1%
+synthetic_AHR_default_step|AHR-GD vs Proj-GD,18W/6NS/0L,Holm family of 384; mean r_rb +0.821
+synthetic_AHR_default_step|AHR-GD vs Riem-GD,18W/6NS/0L,Holm family of 384; mean r_rb +0.898
+synthetic_AHR_default_step|AHR-GD vs Chord-GD,23W/1NS/0L,Holm family of 384; mean r_rb +0.947
+synthetic_AHR_default_step|AHR-GD vs RCG,16W/8NS/0L,Holm family of 384; mean r_rb +0.780
+synthetic_AHR_default_step|AHR-Mom vs Proj-Mom,4W/20NS/0L,Holm family of 384; mean r_rb +0.420
+synthetic_AHR_default_step|AHR-Mom vs Riem-Mom,1W/23NS/0L,Holm family of 384; mean r_rb +0.399
+synthetic_AHR_default_step|AHR-Mom vs Chord-Mom,3W/19NS/2L,Holm family of 384; mean r_rb +0.237
+synthetic_AHR_default_step|AHR-Mom vs RCG,18W/4NS/2L,Holm family of 384; mean r_rb +0.572
+synthetic_AHR_default_step|AHR-Adam vs Proj-Adam,9W/15NS/0L,Holm family of 384; mean r_rb +0.517
+synthetic_AHR_default_step|AHR-Adam vs Riem-Adam,10W/14NS/0L,Holm family of 384; mean r_rb +0.548
+synthetic_AHR_default_step|AHR-Adam vs Chord-Adam,0W/21NS/3L,Holm family of 384; mean r_rb -0.316
+synthetic_AHR_default_step|AHR-Adam vs RCG,8W/16NS/0L,Holm family of 384; mean r_rb +0.463
+synthetic_AHR_default_step|AHR-BB vs Proj-BB,6W/18NS/0L,Holm family of 384; mean r_rb +0.470
+synthetic_AHR_default_step|AHR-BB vs Riem-BB,8W/16NS/0L,Holm family of 384; mean r_rb +0.711
+synthetic_AHR_default_step|AHR-BB vs Chord-BB,9W/15NS/0L,Holm family of 384; mean r_rb +0.763
+synthetic_AHR_default_step|AHR-BB vs RCG,24W/0NS/0L,Holm family of 384; mean r_rb +0.996
+synthetic_AHR_default_step|all bases vs Proj,37W/59NS/0L,37 of the wins have a median difference of at least 1%
+synthetic_AHR_default_step|all bases vs Riem,37W/59NS/0L,37 of the wins have a median difference of at least 1%
+synthetic_AHR_default_step|all bases vs Chord,35W/56NS/5L,35 of the wins have a median difference of at least 1%
+synthetic_AHR_default_step|all bases vs RCG,66W/28NS/2L,66 of the wins have a median difference of at least 1%
+synthetic_AHR_vs_fixed|AHR-GD vs Fix0.25-GD,12W/12NS/0L,Holm family of 480; mean r_rb +0.693
+synthetic_AHR_vs_fixed|AHR-GD vs Fix0.50-GD,14W/10NS/0L,Holm family of 480; mean r_rb +0.734
+synthetic_AHR_vs_fixed|AHR-GD vs Fix0.75-GD,14W/10NS/0L,Holm family of 480; mean r_rb +0.778
+synthetic_AHR_vs_fixed|AHR-GD vs Extend-GD,11W/13NS/0L,Holm family of 480; mean r_rb +0.684
+synthetic_AHR_vs_fixed|AHR-GD vs AIMD-GD,11W/13NS/0L,Holm family of 480; mean r_rb +0.715
+synthetic_AHR_vs_fixed|AHR-Mom vs Fix0.25-Mom,1W/23NS/0L,Holm family of 480; mean r_rb +0.217
+synthetic_AHR_vs_fixed|AHR-Mom vs Fix0.50-Mom,2W/21NS/1L,Holm family of 480; mean r_rb +0.235
+synthetic_AHR_vs_fixed|AHR-Mom vs Fix0.75-Mom,2W/20NS/2L,Holm family of 480; mean r_rb +0.244
+synthetic_AHR_vs_fixed|AHR-Mom vs Extend-Mom,0W/24NS/0L,Holm family of 480; mean r_rb +0.295
+synthetic_AHR_vs_fixed|AHR-Mom vs AIMD-Mom,1W/22NS/1L,Holm family of 480; mean r_rb +0.214
+synthetic_AHR_vs_fixed|AHR-Adam vs Fix0.25-Adam,2W/22NS/0L,Holm family of 480; mean r_rb +0.072
+synthetic_AHR_vs_fixed|AHR-Adam vs Fix0.50-Adam,1W/23NS/0L,Holm family of 480; mean r_rb +0.094
+synthetic_AHR_vs_fixed|AHR-Adam vs Fix0.75-Adam,1W/23NS/0L,Holm family of 480; mean r_rb -0.000
+synthetic_AHR_vs_fixed|AHR-Adam vs Extend-Adam,0W/24NS/0L,Holm family of 480; mean r_rb -0.208
+synthetic_AHR_vs_fixed|AHR-Adam vs AIMD-Adam,0W/24NS/0L,Holm family of 480; mean r_rb -0.124
+synthetic_AHR_vs_fixed|AHR-BB vs Fix0.25-BB,13W/11NS/0L,Holm family of 480; mean r_rb +0.920
+synthetic_AHR_vs_fixed|AHR-BB vs Fix0.50-BB,13W/11NS/0L,Holm family of 480; mean r_rb +0.855
+synthetic_AHR_vs_fixed|AHR-BB vs Fix0.75-BB,12W/12NS/0L,Holm family of 480; mean r_rb +0.862
+synthetic_AHR_vs_fixed|AHR-BB vs Extend-BB,0W/24NS/0L,Holm family of 480; mean r_rb +0.101
+synthetic_AHR_vs_fixed|AHR-BB vs AIMD-BB,9W/15NS/0L,Holm family of 480; mean r_rb +0.938
+synthetic_AHR_vs_fixed|all bases vs Fix0.25,28W/68NS/0L,27 of the wins have a median difference of at least 1%
+synthetic_AHR_vs_fixed|all bases vs Fix0.50,30W/65NS/1L,29 of the wins have a median difference of at least 1%
+synthetic_AHR_vs_fixed|all bases vs Fix0.75,29W/65NS/2L,29 of the wins have a median difference of at least 1%
+synthetic_AHR_vs_fixed|all bases vs Extend,11W/85NS/0L,11 of the wins have a median difference of at least 1%
+synthetic_AHR_vs_fixed|all bases vs AIMD,21W/74NS/1L,21 of the wins have a median difference of at least 1%
+synthetic_other_rules|Extend-GD vs Proj-GD,3W/21NS/0L,Holm family of 384; mean r_rb +0.282
+synthetic_other_rules|Extend-GD vs Riem-GD,0W/24NS/0L,Holm family of 384; mean r_rb +0.035
+synthetic_other_rules|AIMD-GD vs Proj-GD,1W/23NS/0L,Holm family of 384; mean r_rb +0.227
+synthetic_other_rules|AIMD-GD vs Riem-GD,0W/24NS/0L,Holm family of 384; mean r_rb -0.165
+synthetic_other_rules|Extend-Mom vs Proj-Mom,7W/17NS/0L,Holm family of 384; mean r_rb +0.410
+synthetic_other_rules|Extend-Mom vs Riem-Mom,9W/15NS/0L,Holm family of 384; mean r_rb +0.391
+synthetic_other_rules|AIMD-Mom vs Proj-Mom,5W/19NS/0L,Holm family of 384; mean r_rb +0.339
+synthetic_other_rules|AIMD-Mom vs Riem-Mom,5W/19NS/0L,Holm family of 384; mean r_rb +0.274
+synthetic_other_rules|Extend-Adam vs Proj-Adam,2W/22NS/0L,Holm family of 384; mean r_rb +0.349
+synthetic_other_rules|Extend-Adam vs Riem-Adam,4W/20NS/0L,Holm family of 384; mean r_rb +0.314
+synthetic_other_rules|AIMD-Adam vs Proj-Adam,3W/21NS/0L,Holm family of 384; mean r_rb +0.388
+synthetic_other_rules|AIMD-Adam vs Riem-Adam,4W/20NS/0L,Holm family of 384; mean r_rb +0.332
+synthetic_other_rules|Extend-BB vs Proj-BB,6W/18NS/0L,Holm family of 384; mean r_rb +0.410
+synthetic_other_rules|Extend-BB vs Riem-BB,8W/16NS/0L,Holm family of 384; mean r_rb +0.693
+synthetic_other_rules|AIMD-BB vs Proj-BB,0W/17NS/7L,Holm family of 384; mean r_rb -0.533
+synthetic_other_rules|AIMD-BB vs Riem-BB,0W/17NS/7L,Holm family of 384; mean r_rb -0.842
+synthetic_other_rules|all bases vs Proj,27W/158NS/7L,27 of the wins have a median difference of at least 1%
+synthetic_other_rules|all bases vs Riem,30W/155NS/7L,30 of the wins have a median difference of at least 1%
+beamforming_AHR|AHR-GD vs Proj-GD,8W/1NS/0L,Holm family of 144; mean r_rb +0.898
+beamforming_AHR|AHR-GD vs Riem-GD,4W/5NS/0L,Holm family of 144; mean r_rb +0.700
+beamforming_AHR|AHR-GD vs Chord-GD,7W/2NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR|AHR-GD vs RCG,5W/4NS/0L,Holm family of 144; mean r_rb +0.638
+beamforming_AHR|AHR-Mom vs Proj-Mom,1W/8NS/0L,Holm family of 144; mean r_rb +0.331
+beamforming_AHR|AHR-Mom vs Riem-Mom,1W/8NS/0L,Holm family of 144; mean r_rb +0.280
+beamforming_AHR|AHR-Mom vs Chord-Mom,4W/5NS/0L,Holm family of 144; mean r_rb +0.562
+beamforming_AHR|AHR-Mom vs RCG,9W/0NS/0L,Holm family of 144; mean r_rb +0.936
+beamforming_AHR|AHR-Adam vs Proj-Adam,2W/7NS/0L,Holm family of 144; mean r_rb +0.279
+beamforming_AHR|AHR-Adam vs Riem-Adam,0W/9NS/0L,Holm family of 144; mean r_rb +0.128
+beamforming_AHR|AHR-Adam vs Chord-Adam,3W/6NS/0L,Holm family of 144; mean r_rb +0.538
+beamforming_AHR|AHR-Adam vs RCG,0W/2NS/7L,Holm family of 144; mean r_rb -0.849
+beamforming_AHR|AHR-BB vs Proj-BB,7W/2NS/0L,Holm family of 144; mean r_rb +0.985
+beamforming_AHR|AHR-BB vs Riem-BB,7W/2NS/0L,Holm family of 144; mean r_rb +0.984
+beamforming_AHR|AHR-BB vs Chord-BB,9W/0NS/0L,Holm family of 144; mean r_rb +0.996
+beamforming_AHR|AHR-BB vs RCG,9W/0NS/0L,Holm family of 144; mean r_rb +0.926
+beamforming_AHR|all bases vs Proj,18W/18NS/0L,7 of the wins have a median difference of at least 1%
+beamforming_AHR|all bases vs Riem,12W/24NS/0L,3 of the wins have a median difference of at least 1%
+beamforming_AHR|all bases vs Chord,23W/13NS/0L,11 of the wins have a median difference of at least 1%
+beamforming_AHR|all bases vs RCG,23W/6NS/7L,11 of the wins have a median difference of at least 1%
+beamforming_Chord|Chord-GD vs Proj-GD,4W/3NS/2L,Holm family of 72; mean r_rb +0.197
+beamforming_Chord|Chord-GD vs Riem-GD,1W/8NS/0L,Holm family of 72; mean r_rb +0.258
+beamforming_Chord|Chord-Mom vs Proj-Mom,0W/7NS/2L,Holm family of 72; mean r_rb -0.482
+beamforming_Chord|Chord-Mom vs Riem-Mom,0W/6NS/3L,Holm family of 72; mean r_rb -0.488
+beamforming_Chord|Chord-Adam vs Proj-Adam,0W/7NS/2L,Holm family of 72; mean r_rb -0.313
+beamforming_Chord|Chord-Adam vs Riem-Adam,0W/6NS/3L,Holm family of 72; mean r_rb -0.475
+beamforming_Chord|Chord-BB vs Proj-BB,0W/0NS/9L,Holm family of 72; mean r_rb -0.993
+beamforming_Chord|Chord-BB vs Riem-BB,0W/0NS/9L,Holm family of 72; mean r_rb -1.000
+beamforming_Chord|all bases vs Proj,4W/17NS/15L,0 of the wins have a median difference of at least 1%
+beamforming_Chord|all bases vs Riem,1W/20NS/15L,0 of the wins have a median difference of at least 1%
+beamforming_AHR_transferred_step|AHR-GD vs Proj-GD,8W/1NS/0L,Holm family of 144; mean r_rb +0.898
+beamforming_AHR_transferred_step|AHR-GD vs Riem-GD,8W/1NS/0L,Holm family of 144; mean r_rb +0.904
+beamforming_AHR_transferred_step|AHR-GD vs Chord-GD,8W/1NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_transferred_step|AHR-GD vs RCG,5W/4NS/0L,Holm family of 144; mean r_rb +0.638
+beamforming_AHR_transferred_step|AHR-Mom vs Proj-Mom,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_transferred_step|AHR-Mom vs Riem-Mom,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_transferred_step|AHR-Mom vs Chord-Mom,3W/6NS/0L,Holm family of 144; mean r_rb +0.371
+beamforming_AHR_transferred_step|AHR-Mom vs RCG,7W/2NS/0L,Holm family of 144; mean r_rb +0.796
+beamforming_AHR_transferred_step|AHR-Adam vs Proj-Adam,2W/7NS/0L,Holm family of 144; mean r_rb +0.267
+beamforming_AHR_transferred_step|AHR-Adam vs Riem-Adam,0W/9NS/0L,Holm family of 144; mean r_rb +0.126
+beamforming_AHR_transferred_step|AHR-Adam vs Chord-Adam,6W/3NS/0L,Holm family of 144; mean r_rb +0.749
+beamforming_AHR_transferred_step|AHR-Adam vs RCG,0W/2NS/7L,Holm family of 144; mean r_rb -0.849
+beamforming_AHR_transferred_step|AHR-BB vs Proj-BB,7W/2NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_transferred_step|AHR-BB vs Riem-BB,7W/2NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_transferred_step|AHR-BB vs Chord-BB,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_transferred_step|AHR-BB vs RCG,9W/0NS/0L,Holm family of 144; mean r_rb +0.953
+beamforming_AHR_transferred_step|all bases vs Proj,26W/10NS/0L,17 of the wins have a median difference of at least 1%
+beamforming_AHR_transferred_step|all bases vs Riem,24W/12NS/0L,15 of the wins have a median difference of at least 1%
+beamforming_AHR_transferred_step|all bases vs Chord,26W/10NS/0L,15 of the wins have a median difference of at least 1%
+beamforming_AHR_transferred_step|all bases vs RCG,21W/8NS/7L,9 of the wins have a median difference of at least 1%
+beamforming_AHR_default_step|AHR-GD vs Proj-GD,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-GD vs Riem-GD,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-GD vs Chord-GD,8W/1NS/0L,Holm family of 144; mean r_rb +0.978
+beamforming_AHR_default_step|AHR-GD vs RCG,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-Mom vs Proj-Mom,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-Mom vs Riem-Mom,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-Mom vs Chord-Mom,3W/6NS/0L,Holm family of 144; mean r_rb +0.371
+beamforming_AHR_default_step|AHR-Mom vs RCG,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-Adam vs Proj-Adam,1W/8NS/0L,Holm family of 144; mean r_rb +0.268
+beamforming_AHR_default_step|AHR-Adam vs Riem-Adam,0W/9NS/0L,Holm family of 144; mean r_rb +0.175
+beamforming_AHR_default_step|AHR-Adam vs Chord-Adam,7W/2NS/0L,Holm family of 144; mean r_rb +0.746
+beamforming_AHR_default_step|AHR-Adam vs RCG,2W/7NS/0L,Holm family of 144; mean r_rb +0.392
+beamforming_AHR_default_step|AHR-BB vs Proj-BB,7W/2NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-BB vs Riem-BB,7W/2NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-BB vs Chord-BB,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|AHR-BB vs RCG,9W/0NS/0L,Holm family of 144; mean r_rb +1.000
+beamforming_AHR_default_step|all bases vs Proj,26W/10NS/0L,22 of the wins have a median difference of at least 1%
+beamforming_AHR_default_step|all bases vs Riem,25W/11NS/0L,21 of the wins have a median difference of at least 1%
+beamforming_AHR_default_step|all bases vs Chord,27W/9NS/0L,15 of the wins have a median difference of at least 1%
+beamforming_AHR_default_step|all bases vs RCG,29W/7NS/0L,29 of the wins have a median difference of at least 1%
+audit|Proj,infeasible=0; contact=61.1%; cap=0.352%; max_step=0.200069; dip=21.8%; max_dip=1.32e-03,"synthetic suite, tuned steps"
+audit|Riem,infeasible=0; contact=61.7%; cap=0%; max_step=0.200000; dip=24.0%; max_dip=1.32e-03,"synthetic suite, tuned steps"
+audit|Chord,infeasible=0; contact=63.3%; cap=0%; max_step=0.200000; dip=30.2%; max_dip=1.32e-03,"synthetic suite, tuned steps"
+audit|AHR,infeasible=0; contact=58.3%; cap=0%; max_step=0.200000; dip=23.1%; max_dip=1.32e-03,"synthetic suite, tuned steps"
+audit|RCG,infeasible=0; contact=54.3%; cap=0%; max_step=0.200000; dip=21.4%; max_dip=1.32e-03,"synthetic suite, tuned steps"
+audit|SLSQP,infeasible=540267,"synthetic suite, tuned steps"
+snr_gain|AHR-GD minus Proj-GD,-0.01 to +0.20 dB,range over the six user-SNR problems
+snr_gain|AHR-GD minus Riem-GD,+0.07 to +0.17 dB,range over the six user-SNR problems
+snr_gain|Chord-GD minus Proj-GD,-0.12 to +0.08 dB,range over the six user-SNR problems
+snr_gain|Chord-GD minus Riem-GD,-0.05 to +0.09 dB,range over the six user-SNR problems
+snr_gain|AHR-Mom minus Proj-Mom,-0.00 to +0.12 dB,range over the six user-SNR problems
+snr_gain|AHR-Mom minus Riem-Mom,-0.00 to +0.12 dB,range over the six user-SNR problems
+snr_gain|Chord-Mom minus Proj-Mom,-0.01 to +0.10 dB,range over the six user-SNR problems
+snr_gain|Chord-Mom minus Riem-Mom,-0.01 to +0.10 dB,range over the six user-SNR problems
+snr_gain|AHR-Adam minus Proj-Adam,-0.01 to +0.17 dB,range over the six user-SNR problems
+snr_gain|AHR-Adam minus Riem-Adam,-0.03 to +0.15 dB,range over the six user-SNR problems
+snr_gain|Chord-Adam minus Proj-Adam,-0.12 to +0.23 dB,range over the six user-SNR problems
+snr_gain|Chord-Adam minus Riem-Adam,-0.14 to +0.21 dB,range over the six user-SNR problems
+snr_gain|AHR-BB minus Proj-BB,+0.00 to +0.19 dB,range over the six user-SNR problems
+snr_gain|AHR-BB minus Riem-BB,+0.00 to +0.19 dB,range over the six user-SNR problems
+snr_gain|Chord-BB minus Proj-BB,-0.07 to -0.01 dB,range over the six user-SNR problems
+snr_gain|Chord-BB minus Riem-BB,-0.07 to -0.01 dB,range over the six user-SNR problems
+snr_gain_by_step|AHR-Mom minus Proj-Mom|multiplier 1,+0.38 to +0.72 dB,range over the six user-SNR problems
+snr_gain_by_step|AHR-Mom minus Proj-Mom|synthetic multipliers,+0.06 to +0.37 dB,range over the six user-SNR problems
+snr_gain_by_step|AHR-Mom minus Proj-Mom|beamforming multipliers,-0.00 to +0.12 dB,range over the six user-SNR problems
+snr_gain_by_step|Proj-Mom tuned minus Proj-Mom at 1,+0.42 to +0.75 dB,effect of the step size alone
+leakage|BF20-Sec,AHR-Mom +0.00 dB; Chord-Mom -0.06 dB,change against Proj-Mom
+leakage|BF40-Sec,AHR-Mom +0.24 dB; Chord-Mom +0.25 dB,change against Proj-Mom
+leakage|BF64-Sec,AHR-Mom +0.04 dB; Chord-Mom +0.05 dB,change against Proj-Mom
+radius_of_best_point|BF20-Pure,0.9992 / 1.0000 / 1.0000,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF40-Pure,1.0000 / 1.0000 / 1.0000,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF64-Pure,1.0000 / 1.0000 / 1.0000,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF20-Sec,0.9977 / 1.0000 / 1.0000,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF40-Sec,1.0000 / 1.0000 / 1.0000,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF64-Sec,1.0000 / 1.0000 / 1.0000,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF20-Leak,0.9500 / 0.9500 / 0.9500,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF40-Leak,0.9500 / 0.9500 / 0.9500,min / median / max; walls at 0.95 and 1.00
+radius_of_best_point|BF64-Leak,0.9500 / 0.9500 / 0.9500,min / median / max; walls at 0.95 and 1.00
+pca_spread,5.62e-05,largest difference between any two final values of one PCA problem
+pca_missed_target,none,"runs that never reach the target, of 2880"
+pca_problems,8,robust PCA problems that were run
+ahr_gain_sweep|GD|Rot-Rastrig,range 19.06 to 21.45; default 20.33; rank 5 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|GD|Rot-Levy,range 2.746 to 6.829; default 3.184; rank 3 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|GD|Rot-Ellips,range 1.406 to 3.736; default 2.032; rank 3 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|GD|Ext-Ellips,range 0.6337 to 3.288; default 0.6337; rank 1 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|GD|Inn-Ellips,range 1.435 to 6.041; default 2.872; rank 5 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Mom|Rot-Rastrig,range 26.38 to 26.87; default 26.38; rank 3.5 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Mom|Rot-Levy,range 2.891 to 3.5; default 3.35; rank 4 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Mom|Rot-Ellips,range 0.05373 to 0.05488; default 0.05373; rank 3 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Mom|Ext-Ellips,range 0.002345 to 0.04167; default 0.02224; rank 5 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Mom|Inn-Ellips,range 0.5813 to 0.9779; default 0.6501; rank 5.5 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Adam|Rot-Rastrig,range 22.36 to 22.92; default 22.85; rank 4 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Adam|Rot-Levy,range 2.63 to 3.785; default 3.741; rank 6 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Adam|Rot-Ellips,range 0.2258 to 0.3062; default 0.2402; rank 2 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Adam|Ext-Ellips,range 0.732 to 0.8584; default 0.7426; rank 4 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|Adam|Inn-Ellips,range 0.961 to 4.089; default 1.009; rank 3 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|BB|Rot-Rastrig,range 18.9 to 18.9; default 18.9; rank 4 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|BB|Rot-Levy,range 2.588 to 2.685; default 2.588; rank 2 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|BB|Rot-Ellips,range 9.225e-06 to 1.44e-05; default 1.019e-05; rank 2 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|BB|Ext-Ellips,range 8.136e-07 to 6.459e-06; default 1.935e-06; rank 5 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+ahr_gain_sweep|BB|Inn-Ellips,range 0.002603 to 0.1372; default 0.01103; rank 3 of 7,effect of the choices inside AHR (rank 1 = lowest gap)
+step_cap|base,bound 0.0347%; largest Proj excess 0.0347%,Lemma 1 against the observed excess
+step_cap|dR=0.05,bound 0.0321%; largest Proj excess 0.0321%,Lemma 1 against the observed excess
+step_cap|dR=0.50,bound 0.0409%; largest Proj excess 0.0409%,Lemma 1 against the observed excess
+step_cap|smax=0.10,bound 0.0087%; largest Proj excess 0.0087%,Lemma 1 against the observed excess
+step_cap|smax=0.35,bound 0.1064%; largest Proj excess 0.1064%,Lemma 1 against the observed excess
+step_cap|Rin=0.80,bound 0.8034%; largest Proj excess 0.8034%,Lemma 1 against the observed excess
+step_cap|Rin=0.40,bound 3.5276%; largest Proj excess 3.5267%,Lemma 1 against the observed excess
+overhead|D=10|GD,+54.4% vs Riem; +179.0% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=10|Mom,+57.4% vs Riem; +172.8% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=10|Adam,+47.8% vs Riem; +122.0% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=10|BB,+36.8% vs Riem; +131.2% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=50|GD,+51.7% vs Riem; +179.2% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=50|Mom,+56.0% vs Riem; +178.7% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=50|Adam,+47.9% vs Riem; +122.6% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=50|BB,+36.6% vs Riem; +134.2% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=200|GD,+52.2% vs Riem; +178.6% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=200|Mom,+55.5% vs Riem; +182.6% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=200|Adam,+44.5% vs Riem; +115.9% vs Proj,"median CPU time with a cheap objective, one thread"
+overhead|D=200|BB,+35.4% vs Riem; +137.5% vs Proj,"median CPU time with a cheap objective, one thread"
+lambda_order_GD<Mom<Adam,0 of 8 functions,holds for: 
+AHR-GD_vs_Chord-GD_D50,Ras:ns; Ack:win; Lev:win; Ell:win; Ros:ns; Ext:win; InR:win; Inn:win,per function
+wall_active|Chord-GD vs Riem-GD,Ros10:ns; Ros20:win; Ros50:win; Ext10:ns; Ext20:ns; Ext50:loss; InR10:ns; InR20:ns; InR50:ns; Inn10:ns; Inn20:loss; Inn50:ns,problems with an active wall
+wall_active|Chord-Mom vs Riem-Mom,Ros10:ns; Ros20:ns; Ros50:win; Ext10:ns; Ext20:ns; Ext50:loss; InR10:ns; InR20:ns; InR50:win; Inn10:ns; Inn20:win; Inn50:win,problems with an active wall
+wall_active|Chord-Adam vs Riem-Adam,Ros10:ns; Ros20:ns; Ros50:ns; Ext10:win; Ext20:ns; Ext50:loss; InR10:ns; InR20:ns; InR50:ns; Inn10:win; Inn20:ns; Inn50:ns,problems with an active wall
+wall_active|Chord-BB vs Riem-BB,Ros10:ns; Ros20:ns; Ros50:ns; Ext10:loss; Ext20:loss; Ext50:loss; InR10:ns; InR20:ns; InR50:ns; Inn10:loss; Inn20:loss; Inn50:loss,problems with an active wall
+runs_total,138490,"all stages, timing excluded"
+runs_geometric,117460 runs; 117460000 evaluations; 0 infeasible,"Riem, Chord, constant lambda, AHR, RCG"
+runs_projected,19880 runs; 19880000 evaluations; 0 infeasible,Proj
+cap_all_stages,0 steps above the cap,all geometric runs
+tuning_mean_rank|Proj-GD,0.25: 7.00; 0.5: 5.75; 1: 3.38; 2: 2.75; 4: 2.25; 8: 3.04; 16: 3.83,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Riem-GD,0.25: 7.00; 0.5: 5.83; 1: 3.79; 2: 2.71; 4: 1.92; 8: 3.40; 16: 3.35,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Chord-GD,0.25: 6.62; 0.5: 5.46; 1: 2.79; 2: 3.00; 4: 2.96; 8: 3.27; 16: 3.90,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|AHR-GD,0.25: 7.00; 0.5: 5.50; 1: 3.96; 2: 2.79; 4: 2.25; 8: 2.96; 16: 3.54,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Proj-Mom,0.25: 6.92; 0.5: 5.50; 1: 2.83; 2: 2.75; 4: 2.88; 8: 3.48; 16: 3.65,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Riem-Mom,0.25: 6.96; 0.5: 5.46; 1: 2.75; 2: 2.62; 4: 2.96; 8: 3.62; 16: 3.62,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Chord-Mom,0.25: 6.50; 0.5: 5.33; 1: 2.54; 2: 3.12; 4: 3.42; 8: 3.54; 16: 3.54,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|AHR-Mom,0.25: 6.50; 0.5: 5.79; 1: 2.42; 2: 3.08; 4: 2.96; 8: 3.44; 16: 3.81,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Proj-Adam,0.25: 6.46; 0.5: 5.54; 1: 4.25; 2: 3.21; 4: 2.29; 8: 2.79; 16: 3.46,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Riem-Adam,0.25: 6.75; 0.5: 5.54; 1: 3.92; 2: 2.88; 4: 2.46; 8: 2.67; 16: 3.79,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Chord-Adam,0.25: 6.62; 0.5: 5.33; 1: 3.88; 2: 3.00; 4: 2.42; 8: 2.79; 16: 3.96,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|AHR-Adam,0.25: 6.38; 0.5: 5.46; 1: 3.92; 2: 2.83; 4: 2.46; 8: 3.19; 16: 3.77,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Proj-BB,0.25: 3.96; 0.5: 2.38; 1: 1.25; 2: 5.88; 4: 5.67; 8: 4.44; 16: 4.44,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Riem-BB,0.25: 3.85; 0.5: 2.48; 1: 1.21; 2: 5.75; 4: 5.62; 8: 4.94; 16: 4.15,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|Chord-BB,0.25: 3.29; 0.5: 2.38; 1: 2.08; 2: 5.42; 4: 5.25; 8: 4.79; 16: 4.79,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|AHR-BB,0.25: 4.17; 0.5: 2.67; 1: 1.29; 2: 4.75; 4: 4.04; 8: 5.38; 16: 5.71,mean rank of each multiplier on the tuning benchmarks
+tuning_mean_rank|RCG,0.25: 7.00; 0.5: 5.96; 1: 3.00; 2: 2.75; 4: 2.50; 8: 3.38; 16: 3.42,mean rank of each multiplier on the tuning benchmarks
+slsqp_infeasible_share,75.0%,synthetic suite
+ahr_vs_best_endpoint,GD: -65.3%; Mom: -12.3%; Adam: +35.1%; BB: -51.8%,geometric mean of the AHR median against the better of Riem and Chord
+environment|python,3.13.18,recorded during the run
+environment|numpy,2.5.3,recorded during the run
+environment|scipy,1.18.1,recorded during the run
+environment|pandas,3.0.5,recorded during the run
+environment|sklearn,1.9.1,recorded during the run
+environment|matplotlib,3.11.2,recorded during the run
+environment|cpu,Intel(R) Xeon(R) Processor @ 2.30GHz,recorded during the run
+environment|machine,x86_64,recorded during the run
+environment|logical_cpus,2,recorded during the run
+environment|ram_gb,15.7,recorded during the run
+environment|os,Ubuntu 24.04.5 LTS,recorded during the run
+environment|threads_per_process,1,recorded during the run

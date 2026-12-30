@@ -1,0 +1,35 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Robust PCA: median number of function evaluations needed to come within a relative distance of $10^{-4}$ of the best value found by any method. The final values agree in almost all runs, so they cannot rank the methods. Step multipliers were transferred from the synthetic suite. BC: Breast Cancer, Ion: Ionosphere, Son: Sonar, Dig: Digits; W: Welsch loss, C: Cauchy loss.}
+  \label{tab:pca}
+  \begin{tabular}{lcccccccc}
+    \toprule
+    Method & BC-W & BC-C & Ion-W & Ion-C & Son-W & Son-C & Dig-W & Dig-C \\
+    \midrule
+    \textsc{Proj-GD} & 38 & 31 & 32 & 32 & \textbf{40} & 48 & \textbf{36} & 42 \\
+    \textsc{Riem-GD} & 37 & 40 & 32 & 32 & \textbf{40} & 47 & \textbf{36} & \textbf{41} \\
+    \textsc{Chord-GD} & 115 & 106 & 112 & 112 & 218 & 170 & 159 & 226 \\
+    \textsc{AHR-GD} & 33 & 32 & 32 & 32 & \textbf{40} & 40 & \textbf{36} & \textbf{41} \\
+    \midrule
+    \textsc{Proj-Mom} & 66 & 65 & 60 & 62 & 83 & 72 & 68 & 85 \\
+    \textsc{Riem-Mom} & 67 & 64 & 60 & 62 & 82 & 72 & 68 & 84 \\
+    \textsc{Chord-Mom} & 130 & 115 & 120 & 118 & 250 & 192 & 181 & 260 \\
+    \textsc{AHR-Mom} & 130 & 115 & 120 & 118 & 250 & 192 & 181 & 260 \\
+    \midrule
+    \textsc{Proj-Adam} & 81 & 80 & 82 & 81 & 74 & 78 & 73 & 74 \\
+    \textsc{Riem-Adam} & 80 & 78 & 80 & 80 & 75 & 78 & 72 & 72 \\
+    \textsc{Chord-Adam} & 71 & 71 & 72 & 73 & 70 & 70 & 70 & 72 \\
+    \textsc{AHR-Adam} & 77 & 76 & 77 & 76 & 71 & 72 & 71 & 70 \\
+    \midrule
+    \textsc{Proj-BB} & \textbf{32} & 31 & 32 & \textbf{31} & \textbf{40} & 41 & \textbf{36} & \textbf{41} \\
+    \textsc{Riem-BB} & \textbf{32} & \textbf{30} & \textbf{31} & \textbf{31} & \textbf{40} & 42 & \textbf{36} & \textbf{41} \\
+    \textsc{Chord-BB} & \textbf{32} & \textbf{30} & \textbf{31} & \textbf{31} & \textbf{40} & 42 & \textbf{36} & \textbf{41} \\
+    \textsc{AHR-BB} & \textbf{32} & \textbf{30} & \textbf{31} & \textbf{31} & \textbf{40} & 42 & \textbf{36} & \textbf{41} \\
+    \midrule
+    \textsc{RCG+Esc} & 39 & 34 & 32 & 32 & \textbf{40} & \textbf{38} & \textbf{36} & 42 \\
+    \textsc{SLSQP} & 18 & 16 & 16 & 17 & 26 & 28 & 28 & 23 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

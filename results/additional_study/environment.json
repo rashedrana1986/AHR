@@ -1,0 +1,15 @@
+{
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pandas": "2.2.3",
+  "sklearn": "1.6.1",
+  "matplotlib": "3.10.0",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "machine": "x86_64",
+  "logical_cpus": 8,
+  "ram_gb": 51.0,
+  "os": "Ubuntu 24.04.5 LTS",
+  "threads_per_process": "1",
+  "workers": 8
+}

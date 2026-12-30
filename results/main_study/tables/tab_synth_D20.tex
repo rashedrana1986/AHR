@@ -1,0 +1,52 @@
+\begin{sidewaystable}
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Synthetic suite at $D=20$: median (IQR) of the optimality gap $f_{\mathrm{best}}-f^\star$ over 30 runs at the tuned step sizes. Bold marks the lowest median among the four operators for one base optimizer, not among all columns; $\dagger$ marks problems where \textsc{RCG+Esc} has a lower median than all sixteen combinations. \textsc{SLSQP} evaluates points outside the shell and has no step cap. $a\mathrm{e}b$ denotes $a\times10^{b}$.}
+  \label{tab:synth_D20}
+  \begin{tabular}{llccccccc}
+    \toprule
+    Problem & Base & \textsc{Proj} & \textsc{Riem} & \textsc{Chord} & \textsc{AHR} & $\bar\lambda$ & \textsc{RCG+Esc} & \textsc{SLSQP} \\
+    \midrule
+    \textsc{Rot-Rastrig} & GD & 20.75 (6.91) & 21.83 (9.83) & 26.87 (12.9) & \textbf{19.91} (8.80) & 0.260 & 22.45 & 22.88 \\
+     & Mom & 26.76 (10.6) & \textbf{26.25} (10.5) & 29.14 (11.2) & 26.25 (10.5) & 0.241 &  &  \\
+     & Adam & 25.47 (8.73) & 24.38 (7.41) & 24.38 (7.16) & \textbf{23.38} (7.23) & 0.127 &  &  \\
+     & BB & 19.90 (6.96) & 19.90 (7.29) & \textbf{19.45} (7.96) & 19.90 (7.29) & 0.444 &  &  \\
+    \midrule
+    \textsc{Rot-Ackley} & GD & \textbf{2.594} (0.483) & 2.796 (0.658) & 3.428 (0.677) & 2.660 (0.689) & 0.220 & 2.592 & 2.317 \\
+     & Mom & 3.605 (1.23) & \textbf{3.458} (0.774) & 4.007 (0.756) & 3.615 (0.795) & 0.236 &  &  \\
+     & Adam & 2.894 (1.19) & 2.710 (0.886) & \textbf{2.686} (1.11) & 2.911 (0.964) & 0.118 &  &  \\
+     & BB & 2.632 (0.447) & 2.537 (0.582) & 2.603 (0.445) & \textbf{2.476} (0.491) & 0.483 &  &  \\
+    \midrule
+    \textsc{Rot-Levy} & GD & 8.812 (4.95) & 7.287 (4.05) & 9.822 (4.20) & \textbf{5.487} (4.77) & $-$0.175 & 5.950 & 4.252 \\
+     & Mom & 5.106 (3.73) & \textbf{4.350} (2.99) & 4.509 (2.69) & 4.821 (3.15) & 0.304 &  &  \\
+     & Adam & 4.031 (3.86) & 2.942 (3.01) & \textbf{2.362} (3.46) & 3.209 (3.62) & 0.163 &  &  \\
+     & BB & 5.345 (3.42) & 4.996 (4.09) & 6.115 (4.68) & \textbf{4.243} (3.41) & 0.255 &  &  \\
+    \midrule
+    \textsc{Rot-Ellips} & GD & 5.251 (4.40) & 4.720 (5.00) & 6.831 (6.95) & \textbf{2.828} (2.07) & 0.027 & 6.695 & 0 \\
+     & Mom & 0.420 (0.489) & 0.407 (1.20) & 0.057 (0.020) & \textbf{0.057} (0.062) & 0.852 &  &  \\
+     & Adam & 0.170 (0.409) & 0.188 (0.300) & \textbf{0.112} (0.382) & 0.139 (0.266) & 0.695 &  &  \\
+     & BB & \textbf{$1.2\mathrm{e}{-5}$} ($2.0\mathrm{e}{-5}$) & $2.1\mathrm{e}{-5}$ ($4.8\mathrm{e}{-5}$) & $2.7\mathrm{e}{-5}$ (0.853) & $1.3\mathrm{e}{-5}$ ($3.0\mathrm{e}{-5}$) & 0.478 &  &  \\
+    \midrule
+    \textsc{Bnd-Rosenbr} & GD & $4.4\mathrm{e}{-3}$ ($6.3\mathrm{e}{-3}$) & $1.0\mathrm{e}{-3}$ ($3.9\mathrm{e}{-3}$) & \textbf{$5.4\mathrm{e}{-4}$} ($1.9\mathrm{e}{-4}$) & $6.2\mathrm{e}{-4}$ ($8.8\mathrm{e}{-4}$) & 0.340 & $2.0\mathrm{e}{-3}$ & 0 \\
+     & Mom & $7.6\mathrm{e}{-4}$ ($2.4\mathrm{e}{-3}$) & $6.6\mathrm{e}{-4}$ ($3.4\mathrm{e}{-3}$) & \textbf{$3.7\mathrm{e}{-5}$} ($2.0\mathrm{e}{-4}$) & $4.3\mathrm{e}{-5}$ ($9.2\mathrm{e}{-5}$) & 0.714 &  &  \\
+     & Adam & \textbf{$4.1\mathrm{e}{-7}$} ($1.6\mathrm{e}{-5}$) & \textbf{$1.8\mathrm{e}{-7}$} ($6.0\mathrm{e}{-7}$) & \textbf{$2.0\mathrm{e}{-7}$} ($2.8\mathrm{e}{-7}$) & \textbf{$2.6\mathrm{e}{-7}$} ($5.7\mathrm{e}{-7}$) & 0.326 &  &  \\
+     & BB & \textbf{0} (0) & \textbf{0} (0) & \textbf{$8.8\mathrm{e}{-9}$} ($3.1\mathrm{e}{-8}$) & \textbf{0} (0) & 0.454 &  &  \\
+    \midrule
+    \textsc{Ext-Ellips} & GD & 1.371 (4.00) & 1.769 (4.37) & 2.238 (4.89) & \textbf{0.088} (2.03) & $-$0.213 & 3.899 & 0 \\
+     & Mom & 0.053 (0.550) & 0.414 (0.884) & 0.087 (0.119) & \textbf{$1.7\mathrm{e}{-3}$} (0.064) & 0.400 &  &  \\
+     & Adam & 0.981 (3.42) & 0.943 (3.31) & \textbf{0.696} (1.53) & 0.868 (3.65) & 0.196 &  &  \\
+     & BB & $4.8\mathrm{e}{-6}$ ($1.0\mathrm{e}{-5}$) & $5.5\mathrm{e}{-6}$ ($7.9\mathrm{e}{-6}$) & 0.492 (0.373) & \textbf{$8.1\mathrm{e}{-7}$} ($3.1\mathrm{e}{-6}$) & 0.109 &  &  \\
+    \midrule
+    \textsc{InB-Rosenbr} & GD & $4.5\mathrm{e}{-4}$ ($7.2\mathrm{e}{-3}$) & $3.3\mathrm{e}{-4}$ ($1.3\mathrm{e}{-3}$) & $5.2\mathrm{e}{-4}$ ($1.1\mathrm{e}{-4}$) & \textbf{$4.9\mathrm{e}{-5}$} ($1.3\mathrm{e}{-4}$) & 0.067 & $1.3\mathrm{e}{-3}$ & 0 \\
+     & Mom & $1.4\mathrm{e}{-3}$ ($4.7\mathrm{e}{-3}$) & $1.4\mathrm{e}{-3}$ ($2.7\mathrm{e}{-3}$) & \textbf{$5.6\mathrm{e}{-5}$} ($5.6\mathrm{e}{-4}$) & $6.2\mathrm{e}{-5}$ ($3.5\mathrm{e}{-4}$) & 0.687 &  &  \\
+     & Adam & \textbf{$2.9\mathrm{e}{-7}$} ($5.1\mathrm{e}{-6}$) & \textbf{$4.9\mathrm{e}{-7}$} ($1.3\mathrm{e}{-5}$) & \textbf{$2.1\mathrm{e}{-7}$} ($1.3\mathrm{e}{-6}$) & \textbf{$2.5\mathrm{e}{-7}$} ($3.4\mathrm{e}{-6}$) & 0.348 &  &  \\
+     & BB & \textbf{0} ($1.3\mathrm{e}{-9}$) & \textbf{0} ($1.3\mathrm{e}{-9}$) & \textbf{$3.1\mathrm{e}{-8}$} ($1.0\mathrm{e}{-7}$) & \textbf{0} ($2.0\mathrm{e}{-9}$) & 0.387 &  &  \\
+    \midrule
+    \textsc{Inn-Ellips} & GD & 5.632 (11.1) & 5.026 (9.36) & 8.292 (12.1) & \textbf{2.117} (3.11) & $-$0.263 & 10.07 & 0 \\
+     & Mom & 1.496 (1.59) & 1.976 (1.59) & \textbf{0.350} (0.775) & 0.762 (1.42) & 0.568 &  &  \\
+     & Adam & 1.928 (2.23) & 1.928 (2.33) & \textbf{0.743} (2.53) & 0.970 (2.51) & 0.468 &  &  \\
+     & BB & 0.296 (1.15) & 0.332 (1.40) & 3.659 (5.09) & \textbf{0.012} (0.135) & 0.103 &  &  \\
+    \bottomrule
+  \end{tabular}
+\end{sidewaystable}

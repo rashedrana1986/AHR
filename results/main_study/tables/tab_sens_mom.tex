@@ -1,0 +1,54 @@
+\begin{table}[t]
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Sensitivity for \textsc{Mom} at $D=20$ (20 runs, median optimality gap). The baseline is run once and is the common reference of all sweeps.}
+  \label{tab:sens_mom}
+  \begin{tabular}{llccccc}
+    \toprule
+    Setting & Operator & \textsc{Rot-Rastrig} & \textsc{Rot-Levy} & \textsc{Rot-Ellips} & \textsc{Ext-Ellips} & \textsc{Inn-Ellips} \\
+    \midrule
+    baseline & \textsc{Proj} & 26.38 & 3.857 & 0.327 & 0.254 & 1.404 \\
+     & \textsc{Riem} & \textbf{25.88} & 3.406 & 0.527 & 0.380 & 1.214 \\
+     & \textsc{Chord} & 30.12 & \textbf{2.722} & 0.059 & 0.113 & \textbf{0.272} \\
+     & \textsc{AHR} & 26.38 & 3.350 & \textbf{0.054} & \textbf{0.022} & 0.650 \\
+    \midrule
+    $\Delta R=0.05$ & \textsc{Proj} & \textbf{26.25} & 4.341 & 0.406 & 0.131 & 0.908 \\
+     & \textsc{Riem} & 26.65 & 3.859 & 0.919 & 0.122 & 1.043 \\
+     & \textsc{Chord} & 28.77 & \textbf{2.692} & \textbf{0.062} & 0.098 & \textbf{0.302} \\
+     & \textsc{AHR} & 26.62 & 4.096 & 0.117 & \textbf{0.045} & 0.749 \\
+    \midrule
+    $\Delta R=0.50$ & \textsc{Proj} & 27.86 & 5.082 & 0.279 & 0.194 & 1.222 \\
+     & \textsc{Riem} & 25.99 & \textbf{3.087} & 0.436 & 0.187 & 1.388 \\
+     & \textsc{Chord} & 25.99 & 3.099 & 0.058 & 0.082 & \textbf{0.181} \\
+     & \textsc{AHR} & \textbf{25.99} & 3.139 & \textbf{0.049} & \textbf{0.043} & 0.601 \\
+    \midrule
+    $s_{\max}=0.10$ & \textsc{Proj} & 29.96 & \textbf{8.083} & 0.668 & 0.097 & 1.105 \\
+     & \textsc{Riem} & \textbf{28.45} & 8.611 & 0.522 & 0.249 & 1.323 \\
+     & \textsc{Chord} & 30.96 & 8.568 & 0.062 & 0.057 & \textbf{0.287} \\
+     & \textsc{AHR} & 28.86 & 8.374 & \textbf{0.057} & \textbf{0.015} & 0.623 \\
+    \midrule
+    $s_{\max}=0.35$ & \textsc{Proj} & \textbf{25.17} & 4.415 & 0.642 & 0.237 & 1.044 \\
+     & \textsc{Riem} & 26.37 & \textbf{4.153} & 0.352 & 0.224 & 1.092 \\
+     & \textsc{Chord} & 26.96 & 4.453 & 0.059 & 0.088 & \textbf{0.256} \\
+     & \textsc{AHR} & 26.93 & 4.671 & \textbf{0.055} & \textbf{0.036} & 0.617 \\
+    \midrule
+    $[0.8,1.0]$ & \textsc{Proj} & $9.9\mathrm{e}{-3}$ & $1.1\mathrm{e}{-3}$ & 0.481 & 0.364 & 0.827 \\
+     & \textsc{Riem} & $6.7\mathrm{e}{-3}$ & $1.4\mathrm{e}{-3}$ & 1.093 & 0.770 & 1.186 \\
+     & \textsc{Chord} & 2.009 & \textbf{$2.2\mathrm{e}{-4}$} & \textbf{0.059} & \textbf{0.095} & \textbf{0.131} \\
+     & \textsc{AHR} & \textbf{$6.0\mathrm{e}{-4}$} & $3.0\mathrm{e}{-4}$ & 0.261 & 0.106 & 0.384 \\
+    \midrule
+    $[0.4,0.6]$ & \textsc{Proj} & \textbf{$1.8\mathrm{e}{-7}$} & $2.2\mathrm{e}{-4}$ & 0.286 & 0.458 & 0.755 \\
+     & \textsc{Riem} & \textbf{$6.5\mathrm{e}{-8}$} & $1.3\mathrm{e}{-3}$ & 1.159 & 1.543 & 1.245 \\
+     & \textsc{Chord} & $1.7\mathrm{e}{-4}$ & \textbf{$3.9\mathrm{e}{-5}$} & \textbf{0.069} & 0.081 & \textbf{0.067} \\
+     & \textsc{AHR} & $2.1\mathrm{e}{-5}$ & $2.1\mathrm{e}{-4}$ & 0.339 & \textbf{0.056} & 0.249 \\
+    \midrule
+    $\gamma=0.50$ & \textsc{AHR} & 26.38 & 3.241 & 0.054 & $2.5\mathrm{e}{-3}$ & 0.650 \\
+    $\gamma=0.85$ & \textsc{AHR} & 26.38 & 3.487 & 0.054 & $2.3\mathrm{e}{-3}$ & 0.637 \\
+    only $\kappa^{(1)}$ & \textsc{AHR} & 26.38 & 3.486 & 0.054 & 0.039 & 0.584 \\
+    only $\kappa^{(2)}$ & \textsc{AHR} & 26.38 & 3.259 & 0.054 & $2.4\mathrm{e}{-3}$ & 0.581 \\
+    never shorter & \textsc{AHR} & 26.38 & 3.500 & 0.054 & $7.9\mathrm{e}{-3}$ & 0.648 \\
+    always free & \textsc{AHR} & 26.87 & 2.891 & 0.055 & 0.042 & 0.978 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

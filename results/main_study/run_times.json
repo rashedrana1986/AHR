@@ -1,0 +1,17 @@
+{
+  "tune_D10": 226.5,
+  "tune_D20": 222.9,
+  "tune_D50": 238.1,
+  "eng_tune": 133.0,
+  "test_D10": 124.8,
+  "test_D20": 127.3,
+  "test_D50": 139.0,
+  "sens_shell": 215.7,
+  "sens_ahr": 68.2,
+  "escape": 61.6,
+  "beam": 132.9,
+  "pca_BreastCancer": 14.3,
+  "pca_Ionosphere": 12.2,
+  "pca_Sonar": 12.3,
+  "pca_Digits": 27.6
+}

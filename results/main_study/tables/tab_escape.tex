@@ -1,0 +1,16 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Escape ablation with \textsc{GD} over 24 synthetic benchmarks (20 runs): mean $\log_{10}$ distance to the best median of each benchmark (0 is best).}
+  \label{tab:escape}
+  \begin{tabular}{lccc}
+    \toprule
+    Method & no escape & half of the coordinates & all coordinates \\
+    \midrule
+    \textsc{Riem-GD} & 0.880 & 0.806 & 0.813 \\
+    \textsc{Chord-GD} & 0.827 & 0.789 & 0.780 \\
+    \textsc{AHR-GD} & 0.130 & 0.088 & 0.129 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,54 @@
+\begin{table}[t]
+  \centering
+  \scriptsize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Sensitivity for \textsc{BB} at $D=20$ (20 runs, median optimality gap). The baseline is run once and is the common reference of all sweeps.}
+  \label{tab:sens_bb}
+  \begin{tabular}{llccccc}
+    \toprule
+    Setting & Operator & \textsc{Rot-Rastrig} & \textsc{Rot-Levy} & \textsc{Rot-Ellips} & \textsc{Ext-Ellips} & \textsc{Inn-Ellips} \\
+    \midrule
+    baseline & \textsc{Proj} & 20.89 & 3.406 & $1.7\mathrm{e}{-5}$ & $6.3\mathrm{e}{-6}$ & 0.133 \\
+     & \textsc{Riem} & \textbf{18.90} & 2.685 & $1.5\mathrm{e}{-5}$ & $9.7\mathrm{e}{-6}$ & 0.163 \\
+     & \textsc{Chord} & 20.89 & 5.832 & $1.7\mathrm{e}{-5}$ & 0.470 & 4.857 \\
+     & \textsc{AHR} & \textbf{18.90} & \textbf{2.588} & \textbf{$1.0\mathrm{e}{-5}$} & \textbf{$1.9\mathrm{e}{-6}$} & \textbf{0.011} \\
+    \midrule
+    $\Delta R=0.05$ & \textsc{Proj} & \textbf{21.76} & 3.766 & $1.9\mathrm{e}{-5}$ & $6.6\mathrm{e}{-6}$ & 0.160 \\
+     & \textsc{Riem} & 22.75 & 5.820 & $1.9\mathrm{e}{-5}$ & $8.9\mathrm{e}{-6}$ & 0.169 \\
+     & \textsc{Chord} & 22.43 & 8.547 & $5.8\mathrm{e}{-3}$ & 0.505 & 5.244 \\
+     & \textsc{AHR} & 22.75 & \textbf{3.046} & \textbf{$1.6\mathrm{e}{-5}$} & \textbf{$1.7\mathrm{e}{-6}$} & \textbf{0.021} \\
+    \midrule
+    $\Delta R=0.50$ & \textsc{Proj} & 19.99 & 2.992 & \textbf{$9.7\mathrm{e}{-6}$} & $6.6\mathrm{e}{-6}$ & 0.125 \\
+     & \textsc{Riem} & 16.91 & 2.967 & $1.2\mathrm{e}{-5}$ & $7.9\mathrm{e}{-6}$ & 0.100 \\
+     & \textsc{Chord} & \textbf{16.91} & 5.583 & $2.2\mathrm{e}{-5}$ & 0.372 & 4.153 \\
+     & \textsc{AHR} & 16.91 & \textbf{2.580} & $1.3\mathrm{e}{-5}$ & \textbf{$1.5\mathrm{e}{-6}$} & \textbf{$5.1\mathrm{e}{-3}$} \\
+    \midrule
+    $s_{\max}=0.10$ & \textsc{Proj} & 27.36 & 9.039 & \textbf{$1.8\mathrm{e}{-5}$} & $1.8\mathrm{e}{-4}$ & 0.426 \\
+     & \textsc{Riem} & 25.17 & 8.974 & $4.6\mathrm{e}{-5}$ & $1.4\mathrm{e}{-4}$ & 0.403 \\
+     & \textsc{Chord} & 24.09 & 9.558 & $7.1\mathrm{e}{-5}$ & 0.514 & 4.502 \\
+     & \textsc{AHR} & \textbf{24.06} & \textbf{8.017} & $2.2\mathrm{e}{-5}$ & \textbf{$1.9\mathrm{e}{-6}$} & \textbf{0.046} \\
+    \midrule
+    $s_{\max}=0.35$ & \textsc{Proj} & 18.90 & \textbf{4.473} & \textbf{$7.1\mathrm{e}{-6}$} & $6.2\mathrm{e}{-6}$ & 0.055 \\
+     & \textsc{Riem} & 18.29 & 5.120 & \textbf{$6.3\mathrm{e}{-6}$} & $5.8\mathrm{e}{-6}$ & 0.061 \\
+     & \textsc{Chord} & 18.90 & 6.588 & $6.7\mathrm{e}{-5}$ & 0.407 & 4.796 \\
+     & \textsc{AHR} & \textbf{17.20} & 5.120 & $8.1\mathrm{e}{-6}$ & \textbf{$1.8\mathrm{e}{-6}$} & \textbf{$9.0\mathrm{e}{-4}$} \\
+    \midrule
+    $[0.8,1.0]$ & \textsc{Proj} & \textbf{0} & \textbf{0} & $9.3\mathrm{e}{-6}$ & $3.6\mathrm{e}{-6}$ & $3.7\mathrm{e}{-4}$ \\
+     & \textsc{Riem} & \textbf{0} & \textbf{0} & \textbf{$7.2\mathrm{e}{-6}$} & $4.3\mathrm{e}{-6}$ & $7.9\mathrm{e}{-4}$ \\
+     & \textsc{Chord} & \textbf{0} & \textbf{0} & $1.1\mathrm{e}{-5}$ & 0.011 & 0.217 \\
+     & \textsc{AHR} & \textbf{0} & \textbf{0} & $9.7\mathrm{e}{-6}$ & \textbf{$1.5\mathrm{e}{-6}$} & \textbf{$3.9\mathrm{e}{-5}$} \\
+    \midrule
+    $[0.4,0.6]$ & \textsc{Proj} & \textbf{0} & \textbf{0} & \textbf{$8.7\mathrm{e}{-6}$} & $2.5\mathrm{e}{-6}$ & $7.0\mathrm{e}{-5}$ \\
+     & \textsc{Riem} & \textbf{0} & \textbf{0} & $1.5\mathrm{e}{-5}$ & \textbf{$2.0\mathrm{e}{-6}$} & $2.8\mathrm{e}{-4}$ \\
+     & \textsc{Chord} & \textbf{0} & \textbf{0} & $1.3\mathrm{e}{-5}$ & $3.4\mathrm{e}{-3}$ & 0.052 \\
+     & \textsc{AHR} & \textbf{0} & \textbf{0} & $1.8\mathrm{e}{-5}$ & \textbf{$1.1\mathrm{e}{-6}$} & \textbf{$4.1\mathrm{e}{-5}$} \\
+    \midrule
+    $\gamma=0.50$ & \textsc{AHR} & 18.90 & 2.588 & $9.2\mathrm{e}{-6}$ & $8.1\mathrm{e}{-7}$ & $2.6\mathrm{e}{-3}$ \\
+    $\gamma=0.85$ & \textsc{AHR} & 18.90 & 2.588 & $1.1\mathrm{e}{-5}$ & $1.9\mathrm{e}{-6}$ & 0.029 \\
+    only $\kappa^{(1)}$ & \textsc{AHR} & 18.90 & 2.685 & $1.4\mathrm{e}{-5}$ & $6.5\mathrm{e}{-6}$ & 0.019 \\
+    only $\kappa^{(2)}$ & \textsc{AHR} & 18.90 & 2.685 & $1.3\mathrm{e}{-5}$ & $6.4\mathrm{e}{-6}$ & 0.137 \\
+    never shorter & \textsc{AHR} & 18.90 & 2.590 & $1.0\mathrm{e}{-5}$ & $8.1\mathrm{e}{-7}$ & 0.014 \\
+    always free & \textsc{AHR} & 18.90 & 2.588 & $1.4\mathrm{e}{-5}$ & $1.0\mathrm{e}{-6}$ & $9.9\mathrm{e}{-3}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,15 @@
+{
+  "gen_tune": 1168.8,
+  "gen_test": 756.9,
+  "noise_tune_0": 470.8,
+  "noise_tune_0.01": 513.5,
+  "noise_tune_0.1": 507.7,
+  "noise_tune_0.5": 510.8,
+  "noise_test_0": 301.4,
+  "noise_test_0.01": 320.5,
+  "noise_test_0.1": 310.9,
+  "noise_test_0.5": 353.7,
+  "shells": 213.9,
+  "budget": 570.5,
+  "real": 451.2
+}

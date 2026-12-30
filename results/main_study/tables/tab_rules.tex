@@ -1,0 +1,20 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Three rules for $\lambda$ on the synthetic suite, each at its own tuned step sizes: significant wins / not significant / significant losses after Holm correction, and mean $\log_{10}$ distance to the best median of the three rules (0 is best). \textsc{Extend} is \textsc{AHR} without shortening ($\lambda\ge0$); \textsc{AIMD} raises and lowers $\lambda$ by fixed amounts.}
+  \label{tab:rules}
+  \begin{tabular}{lcccccccc}
+    \toprule
+     & \multicolumn{3}{c}{against \textsc{Proj}} & \multicolumn{2}{c}{\textsc{AHR} against} & \multicolumn{3}{c}{mean $\log_{10}$ distance} \\
+    Base & \textsc{AIMD} & \textsc{Extend} & \textsc{AHR} & \textsc{AIMD} & \textsc{Extend} & \textsc{AIMD} & \textsc{Extend} & \textsc{AHR} \\
+    \midrule
+    \textsc{GD} & 1/23/0 & 3/21/0 & 16/8/0 & 11/13/0 & 11/13/0 & 0.565 & 0.538 & 0.000 \\
+    \textsc{Mom} & 5/19/0 & 7/17/0 & 7/17/0 & 1/22/1 & 0/24/0 & 0.179 & 0.092 & 0.047 \\
+    \textsc{Adam} & 3/21/0 & 2/22/0 & 2/22/0 & 0/24/0 & 0/24/0 & 0.031 & 0.048 & 0.072 \\
+    \textsc{BB} & 0/17/7 & 6/18/0 & 6/18/0 & 9/15/0 & 0/24/0 & 1.113 & 0.021 & 0.019 \\
+    \midrule
+    All bases & 9/80/7 & 18/78/0 & 31/65/0 & 21/74/1 & 11/85/0 & -- & -- & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}

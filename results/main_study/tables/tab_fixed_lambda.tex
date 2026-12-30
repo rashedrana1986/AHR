@@ -1,0 +1,21 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Adaptive against constant $\lambda$, each at its own tuned step size. Entries are the mean $\log_{10}$ distance to the best median of the row's six variants (0 is best); the second line gives significant wins and losses of \textsc{AHR}.}
+  \label{tab:fixed_lambda}
+  \begin{tabular}{lcccccc}
+    \toprule
+    Base & $\lambda=0$ & 0.25 & 0.50 & 0.75 & $\lambda=1$ & \textsc{AHR} \\
+    \midrule
+    GD & 0.555 & 0.608 & 0.653 & 0.718 & 0.571 & \textbf{0.004} \\
+    \quad\textsc{AHR} win--loss & 12--0 & 12--0 & 14--0 & 14--0 & 17--0 & -- \\
+    Mom & 0.778 & 0.315 & 0.376 & 0.415 & 0.491 & \textbf{0.201} \\
+    \quad\textsc{AHR} win--loss & 9--0 & 1--0 & 2--1 & 2--2 & 3--2 & -- \\
+    Adam & 0.214 & 0.147 & 0.122 & 0.093 & \textbf{0.028} & 0.141 \\
+    \quad\textsc{AHR} win--loss & 4--0 & 2--0 & 1--0 & 1--0 & 1--0 & -- \\
+    BB & 0.322 & 1.290 & 1.359 & 1.393 & 1.130 & \textbf{0.004} \\
+    \quad\textsc{AHR} win--loss & 7--0 & 13--0 & 13--0 & 12--0 & 9--0 & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[t]
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \caption{Selected step multipliers. Each method was tuned on separate instances with the same grid $\{0.25, 0.5, 1, 2, 4, 8, 16\}$, which multiplies $\alpha_0$, $\eta$ or the Barzilai--Borwein step; the multiplier with the lowest mean rank was kept. BF: beamforming.}
+  \label{tab:steps}
+  \begin{tabular}{lcccccccc}
+    \toprule
+    Operator & \textsc{GD} & \textsc{Mom} & \textsc{Adam} & \textsc{BB} & \textsc{GD} (BF) & \textsc{Mom} (BF) & \textsc{Adam} (BF) & \textsc{BB} (BF) \\
+    \midrule
+    \textsc{Proj} & 4 & 2 & 4 & 1 & 4 & 16 & 4 & 1 \\
+    \textsc{Riem} & 4 & 2 & 4 & 1 & 8 & 16 & 2 & 1 \\
+    \textsc{Chord} & 1 & 1 & 4 & 1 & 2 & 1 & 0.5 & 0.25 \\
+    \textsc{AHR} & 4 & 1 & 4 & 1 & 4 & 16 & 2 & 0.5 \\
+    \midrule
+    $\lambda=0.25$ & 4 & 1 & 4 & 0.5 & -- & -- & -- & -- \\
+    $\lambda=0.50$ & 4 & 1 & 4 & 0.5 & -- & -- & -- & -- \\
+    $\lambda=0.75$ & 4 & 1 & 4 & 0.5 & -- & -- & -- & -- \\
+    \textsc{Extend} & 4 & 1 & 4 & 1 & -- & -- & -- & -- \\
+    \textsc{AIMD} & 4 & 1 & 4 & 1 & -- & -- & -- & -- \\
+    \textsc{RCG+Esc} & 4 & -- & -- & -- & 4 & -- & -- & -- \\
+    \bottomrule
+  \end{tabular}
+\end{table}
